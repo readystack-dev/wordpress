@@ -1,9 +1,9 @@
 {
   "bases": [
     {
-      "digest": "sha256:9a04f13b3f80ef056361e30868593b1cfd2279fe19e4081cb93a90bf56819d6a",
-      "layout": "bases/ubuntu_24.04_9c7f200c07e3.oci",
-      "ref": "ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289"
+      "digest": "sha256:b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486",
+      "layout": "bases/ubuntu_24.04_261d8cb462e9.oci",
+      "ref": "ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2"
     }
   ],
   "engine": {
@@ -16,8 +16,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796178213,
-    "tree_hash": "sha256:4b1a5efcc93215dbc205f8aa71bb468d90b173eb18490bc4fa716d3e21fb885c"
+    "source_date_epoch": 1796194335,
+    "tree_hash": "sha256:13e5a71cdba6945be48532b562f7630f8ce0ea5a0f618352b4791939bd415d71"
   },
   "probe": {
     "http_path": "/?rest_route=/&_fields=name,url",
@@ -26,8 +26,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:05c17296256c4bcff559d93ad26699517642352b5f4f2bd9e7f03c9b4409aa96",
-    "image_manifest_digest": "sha256:dd35384777b87736ebec64aebeb6d3a512f7cc7d63cd7112ed9e09e734751583",
-    "name": "docker.io/readystack/wordpress:7.1.5-CE-ubuntu24.04-r8"
+    "config_digest": "sha256:16ceb1c65a47e19f41f69e147f80d8854a901b425cf98b45200b62af5c1a26fe",
+    "image_manifest_digest": "sha256:f0ea82f1762e6db57333065a5ee64f3f4ab6e83888ddd12564733927d1c15a3e",
+    "name": "docker.io/readystack/wordpress:7.1.5-CE-ubuntu24.04-r9"
   }
 }

@@ -1,6 +1,6 @@
 # GENERATED L-009 hermetic PHP build on Ubuntu's own packages (--network=none, SBOM+SLSA-attestation-producing).
 # Pinned ubuntu:24.04; vendored app source + the deb closure (Ubuntu's PHP 8.3, its extensions, Apache, runtime debs).
-FROM ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289
+FROM ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2
 ENV DEBIAN_FRONTEND=noninteractive APACHE_RUN_USER=www-data APACHE_RUN_GROUP=www-data
 RUN --mount=type=bind,source=vendored/debs,target=/tmp/debs \
     set --; for f in /tmp/debs/*.deb; do [ -e "$f" ] && set -- "$@" "$f"; done; \
@@ -33,7 +33,7 @@ RUN chmod 0755 /usr/local/bin/apache2-foreground && \
 RUN for sapi in apache2 cli; do \
       PHP_INI_SCAN_DIR=/etc/php/8.3/$sapi/conf.d php -c /etc/php/8.3/$sapi/php.ini -r '$m = array_map("strtolower", array_merge(get_loaded_extensions(), get_loaded_extensions(true))); $x = array_diff(array_slice($argv, 1), $m); if ($x) { fwrite(STDERR, "missing PHP extensions: " . implode(", ", $x) . "\n"); exit(1); }' "gd" "intl" "zip" "exif" "bcmath" "mysqli" "zend opcache" "pdo_sqlite" "curl" "dom" "mbstring" "xml" "fileinfo" "sodium" || { echo "for the $sapi configuration"; exit 1; }; \
     done
-ARG SOURCE_DATE_EPOCH=1796178213
+ARG SOURCE_DATE_EPOCH=1796194335
 RUN (getent passwd www-data >/dev/null 2>&1 || (groupadd -r www-data && useradd -r -g www-data -d /var/www/html www-data)) && \
     mkdir -p /var/www/html/wp-content /var/lib/wordpress /var/run/apache2 /var/lock/apache2 /var/log/apache2 && \
     : "${SOURCE_DATE_EPOCH:?SOURCE_DATE_EPOCH must be set for a reproducible build}" && \
@@ -73,7 +73,7 @@ RUN chown -R www-data:www-data /var/www/html/wp-content /var/lib/wordpress /var/
 LABEL org.opencontainers.image.title="WordPress"
 LABEL org.opencontainers.image.source="https://github.com/readystack-dev/wordpress"
 LABEL org.opencontainers.image.licenses="GPL-2.0-or-later"
-LABEL org.opencontainers.image.version="7.1.5-CE-ubuntu24.04-r8"
+LABEL org.opencontainers.image.version="7.1.5-CE-ubuntu24.04-r9"
 LABEL org.opencontainers.image.description="WordPress, the open-source publishing platform (GPL-2.0-or-later, PHP/Apache), with an embedded SQLite database by default."
 LABEL org.opencontainers.image.vendor="ReadyStack.dev"
 LABEL readystack.product="wordpress"
