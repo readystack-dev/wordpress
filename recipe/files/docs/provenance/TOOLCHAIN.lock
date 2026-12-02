@@ -76,9 +76,9 @@
       "reason": "USN-8846-2: libheif1 1.17.6-1ubuntu4.9 -> 1.17.6-1ubuntu4.10"
     },
     {
-      "min_version": "2.6.1-2ubuntu0.7",
+      "min_version": "2.6.1-2ubuntu0.8",
       "package": "libexpat1",
-      "reason": "USN-9196-1: libexpat1 2.6.1-2ubuntu0.6 -> 2.6.1-2ubuntu0.7"
+      "reason": "USN-9276-1: libexpat1 2.6.1-2ubuntu0.7 -> 2.6.1-2ubuntu0.8"
     },
     {
       "min_version": "1.20.1-6ubuntu2.12",
@@ -99,10 +99,25 @@
       "min_version": "1.20.1-6ubuntu2.12",
       "package": "libkrb5support0",
       "reason": "USN-9202-1: libkrb5support0 1.20.1-6ubuntu2.10 -> 1.20.1-6ubuntu2.12"
+    },
+    {
+      "min_version": "74.2-1ubuntu3.2",
+      "package": "libicu74",
+      "reason": "USN-9210-1: libicu74 74.2-1ubuntu3.1 -> 74.2-1ubuntu3.2"
+    },
+    {
+      "min_version": "2.1.28+dfsg1-5ubuntu3.2",
+      "package": "libsasl2-2",
+      "reason": "USN-9275-1: libsasl2-2 2.1.28+dfsg1-5ubuntu3.1 -> 2.1.28+dfsg1-5ubuntu3.2"
+    },
+    {
+      "min_version": "2.1.28+dfsg1-5ubuntu3.2",
+      "package": "libsasl2-modules-db",
+      "reason": "USN-9275-1: libsasl2-modules-db 2.1.28+dfsg1-5ubuntu3.1 -> 2.1.28+dfsg1-5ubuntu3.2"
     }
   ],
   "build_method": "source-rebuild-php",
-  "chain_id": 1283,
+  "chain_id": 1333,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -254,9 +269,9 @@
     "ref": "7.1.5",
     "release_notes_url": "https://wordpress.org/documentation/wordpress-version/version-{version_dashed}/",
     "repo": "https://github.com/WordPress/WordPress",
-    "source_date_epoch": 1795670524,
+    "source_date_epoch": 1796178213,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 7.1.5-CE-ubuntu24.04-r7 was cut (2026-11-26T05:22:04Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 7be93a9688cf, dated 2026-11-18T16:27:36Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 7.1.5-CE-ubuntu24.04-r8 was cut (2026-12-02T02:23:33Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 7be93a9688cf, dated 2026-11-18T16:27:36Z (source.commit_epoch).",
     "sqlite_integration": {
       "commit": "085ea60b16c648d40464654afa667f0812c040de",
       "commit_date": "2026-09-10T09:50:45+02:00",
