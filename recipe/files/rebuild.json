@@ -16,8 +16,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796194335,
-    "tree_hash": "sha256:13e5a71cdba6945be48532b562f7630f8ce0ea5a0f618352b4791939bd415d71"
+    "source_date_epoch": 1796386961,
+    "tree_hash": "sha256:8b88aabfe8a747a8f2224e0e53078d5cfa75fcc8211e6ba3f5b2cf3dadc78f6f"
   },
   "probe": {
     "http_path": "/?rest_route=/&_fields=name,url",
@@ -26,8 +26,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:16ceb1c65a47e19f41f69e147f80d8854a901b425cf98b45200b62af5c1a26fe",
-    "image_manifest_digest": "sha256:f0ea82f1762e6db57333065a5ee64f3f4ab6e83888ddd12564733927d1c15a3e",
-    "name": "docker.io/readystack/wordpress:7.1.5-CE-ubuntu24.04-r9"
+    "config_digest": "sha256:fa7a9053b33f274b662f0047846a7c188b7faa383d94d23b06254e57dde3d349",
+    "image_manifest_digest": "sha256:f20c7ed41aef45fc5979818ce40b2dcec8ddff4d4def285622607d3e5174cdc2",
+    "name": "docker.io/readystack/wordpress:7.1.5-CE-ubuntu24.04-r10"
   }
 }

@@ -6,13 +6,13 @@
 
 # WordPress: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/wordpress:7.1.5-CE-ubuntu24.04-r9`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/wordpress:7.1.5-CE-ubuntu24.04-r10`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [7.1.5-CE-ubuntu24.04-r9](https://github.com/readystack-dev/wordpress/releases/tag/7.1.5-CE-ubuntu24.04-r9)
-- Image: [`docker.io/readystack/wordpress:7.1.5-CE-ubuntu24.04-r9`](https://hub.docker.com/r/readystack/wordpress/tags), manifest digest `sha256:f0ea82f1762e6db57333065a5ee64f3f4ab6e83888ddd12564733927d1c15a3e`
+- Release: [7.1.5-CE-ubuntu24.04-r10](https://github.com/readystack-dev/wordpress/releases/tag/7.1.5-CE-ubuntu24.04-r10)
+- Image: [`docker.io/readystack/wordpress:7.1.5-CE-ubuntu24.04-r10`](https://hub.docker.com/r/readystack/wordpress/tags), manifest digest `sha256:f20c7ed41aef45fc5979818ce40b2dcec8ddff4d4def285622607d3e5174cdc2`
 - Product page: https://readystack.dev/products/wordpress
 - Source and build recipe: https://readystack.dev/products/wordpress/recipe
-- Build trail: https://readystack.dev/products/wordpress/trail/7.1.5-CE-ubuntu24.04-r9
+- Build trail: https://readystack.dev/products/wordpress/trail/7.1.5-CE-ubuntu24.04-r10
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=wordpress
 
 ## The image
@@ -31,12 +31,12 @@ From the upstream project's own description: https://wordpress.org/about/, https
 
 ## This release
 
-- Docker Scout policy grade at release: **A** (94%), graded 2026-12-02 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-04 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
   - Docker Scout counts 135 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
 - Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
 - Runs as a non-root user (`www-data`).
 - Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-12-02; the rebuilt image digest is the published one.
+- Rebuilt from this kit with network egress blocked on 2026-12-04; the rebuilt image digest is the published one.
 - Base: Ubuntu 24.04.
 
 The current grade, measured again every day, is on https://readystack.dev/products/wordpress.
@@ -45,7 +45,7 @@ WordPress is distributed under its upstream licence (GPL-2.0-or-later); the kit 
 
 ## Download
 
-From the [7.1.5-CE-ubuntu24.04-r9 release](https://github.com/readystack-dev/wordpress/releases/tag/7.1.5-CE-ubuntu24.04-r9): `ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r9.tar.gz` (266.1 MB), SHA-256 `ddbaa1053594a804cf4a3f36b344f446c8820e632069392e476cd6fd8567e08a`.
+From the [7.1.5-CE-ubuntu24.04-r10 release](https://github.com/readystack-dev/wordpress/releases/tag/7.1.5-CE-ubuntu24.04-r10): `ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r10.tar.gz` (267.7 MB), SHA-256 `043cc56e1ade59dea32b7e0d56e46cf0dc89ac965968cfe8ae3fece78e7dd73f`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +57,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r9.rebuild.json.sigstore ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r9.rebuild.json
+  --bundle ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r10.rebuild.json.sigstore ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r10.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r9.tar.gz
-cd 7.1.5-CE-ubuntu24.04-r9
+tar -xpzf ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r10.tar.gz
+cd 7.1.5-CE-ubuntu24.04-r10
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r9.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r10.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 
