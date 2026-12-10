@@ -66,14 +66,14 @@
       "reason": "USN-9187-1: libssh-4 0.10.6-2ubuntu0.5 -> 0.10.6-2ubuntu0.6"
     },
     {
-      "min_version": "1.17.6-1ubuntu4.10",
+      "min_version": "1.17.6-1ubuntu4.11",
       "package": "libheif-plugin-aomdec",
-      "reason": "USN-8846-2: libheif-plugin-aomdec 1.17.6-1ubuntu4.9 -> 1.17.6-1ubuntu4.10"
+      "reason": "UBUNTU-CVE-2026-142502: libheif-plugin-aomdec 1.17.6-1ubuntu4.10 -> 1.17.6-1ubuntu4.11"
     },
     {
-      "min_version": "1.17.6-1ubuntu4.10",
+      "min_version": "1.17.6-1ubuntu4.11",
       "package": "libheif1",
-      "reason": "USN-8846-2: libheif1 1.17.6-1ubuntu4.9 -> 1.17.6-1ubuntu4.10"
+      "reason": "UBUNTU-CVE-2026-142502: libheif1 1.17.6-1ubuntu4.10 -> 1.17.6-1ubuntu4.11"
     },
     {
       "min_version": "2.6.1-2ubuntu0.9",
@@ -117,7 +117,7 @@
     }
   ],
   "build_method": "source-rebuild-php",
-  "chain_id": 1521,
+  "chain_id": 1575,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -269,9 +269,9 @@
     "ref": "7.1.5",
     "release_notes_url": "https://wordpress.org/documentation/wordpress-version/version-{version_dashed}/",
     "repo": "https://github.com/WordPress/WordPress",
-    "source_date_epoch": 1796790090,
+    "source_date_epoch": 1796872998,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 7.1.5-CE-ubuntu24.04-r11 was cut (2026-12-09T04:21:30Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 7be93a9688cf, dated 2026-11-18T16:27:36Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 7.1.5-CE-ubuntu24.04-r12 was cut (2026-12-10T03:23:18Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 7be93a9688cf, dated 2026-11-18T16:27:36Z (source.commit_epoch).",
     "sqlite_integration": {
       "commit": "085ea60b16c648d40464654afa667f0812c040de",
       "commit_date": "2026-09-10T09:50:45+02:00",
