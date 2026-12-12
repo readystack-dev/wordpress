@@ -6,9 +6,9 @@
       "reason": "CVE-2026-88806 (HIGH per Ubuntu, OSV UBUNTU-CVE-2026-88806; Scout rates it MEDIUM). noble-security published the fix 2026-10-12, after chain 540 vendored 2:1.8.7-1build1, so G8's OSV cross-check returned REPUBLISH_REQUIRED at publish (watch_queue 7537)."
     },
     {
-      "min_version": "2.4.58-1ubuntu8.19",
+      "min_version": "2.4.58-1ubuntu8.21",
       "package": "apache2-bin",
-      "reason": "USN-9090-1: apache2-bin 2.4.58-1ubuntu8.18 -> 2.4.58-1ubuntu8.19"
+      "reason": "UBUNTU-CVE-2026-137827: apache2-bin 2.4.58-1ubuntu8.20 -> 2.4.58-1ubuntu8.21"
     },
     {
       "min_version": "8.3.6-0ubuntu0.24.04.13",
@@ -16,19 +16,19 @@
       "reason": "CVE-2026-109618, CVE-2026-109619: php8.3-zip 8.3.6-0ubuntu0.24.04.12 -> 8.3.6-0ubuntu0.24.04.13"
     },
     {
-      "min_version": "2.4.58-1ubuntu8.19",
+      "min_version": "2.4.58-1ubuntu8.21",
       "package": "apache2",
-      "reason": "USN-9090-1: apache2 2.4.58-1ubuntu8.18 -> 2.4.58-1ubuntu8.19"
+      "reason": "UBUNTU-CVE-2026-137827: apache2 2.4.58-1ubuntu8.20 -> 2.4.58-1ubuntu8.21"
     },
     {
-      "min_version": "2.4.58-1ubuntu8.19",
+      "min_version": "2.4.58-1ubuntu8.21",
       "package": "apache2-data",
-      "reason": "USN-9090-1: apache2-data 2.4.58-1ubuntu8.18 -> 2.4.58-1ubuntu8.19"
+      "reason": "UBUNTU-CVE-2026-137827: apache2-data 2.4.58-1ubuntu8.20 -> 2.4.58-1ubuntu8.21"
     },
     {
-      "min_version": "2.4.58-1ubuntu8.19",
+      "min_version": "2.4.58-1ubuntu8.21",
       "package": "apache2-utils",
-      "reason": "USN-9090-1: apache2-utils 2.4.58-1ubuntu8.18 -> 2.4.58-1ubuntu8.19"
+      "reason": "UBUNTU-CVE-2026-137827: apache2-utils 2.4.58-1ubuntu8.20 -> 2.4.58-1ubuntu8.21"
     },
     {
       "min_version": "5.38.2-3.2ubuntu0.7",
@@ -117,7 +117,7 @@
     }
   ],
   "build_method": "source-rebuild-php",
-  "chain_id": 1575,
+  "chain_id": 1582,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -269,9 +269,9 @@
     "ref": "7.1.5",
     "release_notes_url": "https://wordpress.org/documentation/wordpress-version/version-{version_dashed}/",
     "repo": "https://github.com/WordPress/WordPress",
-    "source_date_epoch": 1796872998,
+    "source_date_epoch": 1796995357,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 7.1.5-CE-ubuntu24.04-r12 was cut (2026-12-10T03:23:18Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 7be93a9688cf, dated 2026-11-18T16:27:36Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 7.1.5-CE-ubuntu24.04-r13 was cut (2026-12-11T13:22:37Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 7be93a9688cf, dated 2026-11-18T16:27:36Z (source.commit_epoch).",
     "sqlite_integration": {
       "commit": "085ea60b16c648d40464654afa667f0812c040de",
       "commit_date": "2026-09-10T09:50:45+02:00",
