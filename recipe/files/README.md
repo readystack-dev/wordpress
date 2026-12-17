@@ -1,6 +1,6 @@
-# Build kit for `readystack/wordpress:7.1.5-CE-ubuntu24.04-r14`
+# Build kit for `readystack/wordpress:7.1.5-CE-ubuntu24.04-r15`
 
-This archive rebuilds the linux/amd64 image `readystack/wordpress:7.1.5-CE-ubuntu24.04-r14` from its own contents, with the network off, and checks the result against the image digest ReadyStack published, `sha256:5a35754d3730b9d71e39745bb78867d5f68a19ce0cbc0fc0a880413e4f1c7259` (also in `TARGET_DIGEST.txt`). It holds everything the build needs, not the image itself.
+This archive rebuilds the linux/amd64 image `readystack/wordpress:7.1.5-CE-ubuntu24.04-r15` from its own contents, with the network off, and checks the result against the image digest ReadyStack published, `sha256:8a4babf4449cbf25a6212010255452f202ccecdfd5afb02d33880d4e30b460e3` (also in `TARGET_DIGEST.txt`). It holds everything the build needs, not the image itself.
 
 Every release of this kit, its recipe and its defect issues are published at https://github.com/readystack-dev/wordpress; the product page is https://readystack.dev/products/wordpress.
 
@@ -9,8 +9,8 @@ Every release of this kit, its recipe and its defect issues are published at htt
 You need linux/amd64 Docker with `buildx` 0.30 or later, `jq` and `tar` (docs/REBUILD.md lists the rest, if any, and the hardware ReadyStack used).
 
 ```
-tar -xpzf ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r14.tar.gz    # -p keeps each file's mode
-cd 7.1.5-CE-ubuntu24.04-r14
+tar -xpzf ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r15.tar.gz    # -p keeps each file's mode
+cd 7.1.5-CE-ubuntu24.04-r15
 ./BUILD_OFFLINE.sh            # builds with the network off, from this archive alone
 ./VERIFY_OFFLINE.sh           # compares the rebuilt digest with the published one, then checks the image
 ```
@@ -25,8 +25,8 @@ ReadyStack signs this archive's `rebuild.json` with its release key once the fin
 
 ```
 curl -fsSLo ../cosign.pub https://readystack.dev/keys/cosign.pub
-curl -fsSLo ../ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r14.rebuild.json.sigstore https://readystack.dev/api/kit/wordpress/7.1.5-CE-ubuntu24.04-r14/files/ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r14.rebuild.json.sigstore
-python3 docs/rebuild-bundle/rebuild_bundle.py validate . --key ../cosign.pub --signature ../ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r14.rebuild.json.sigstore
+curl -fsSLo ../ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r15.rebuild.json.sigstore https://readystack.dev/api/kit/wordpress/7.1.5-CE-ubuntu24.04-r15/files/ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r15.rebuild.json.sigstore
+python3 docs/rebuild-bundle/rebuild_bundle.py validate . --key ../cosign.pub --signature ../ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r15.rebuild.json.sigstore
 ```
 
 `validate` needs Python 3 and cosign. Without building anything it checks the signature over `rebuild.json`, every file's checksum, the tree hash over every file's path, mode and content, each base image layout's digest and the builder archive. `verify`, with the same arguments, also rebuilds with the builder's network egress blocked and exits 0 only when the rebuilt digest is the published one (docs/REBUILD.md).
