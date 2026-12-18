@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:8a4babf4449cbf25a6212010255452f202ccecdfd5afb02d33880d4e30b460e3
-config_digest=sha256:d2c97b8226e92d13901329ec6fed2fa3aeb7f63f8b72a9c44dde6744c4ba5d18
-tag=readystack/wordpress:7.1.5-CE-ubuntu24.04-r15
+image_manifest_digest=sha256:36d5390c624c924edde20e32ee4d3f56e8282afce3f8290325a377633e8b5a3a
+config_digest=sha256:8ebd8e0627a4a2b0cd575a7f5b48ebf9a0db48f1c28c01b0a323cad793bd4890
+tag=readystack/wordpress:7.1.5-CE-ubuntu24.04-r16
 probe_port=8080
 probe_path=/?rest_route=/&_fields=name,url
 probe_timeout=180
