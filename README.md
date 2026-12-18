@@ -2,15 +2,17 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fwordpress-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/wordpress) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/wordpress)](https://hub.docker.com/r/readystack/wordpress)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fwordpress-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/wordpress) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/wordpress)](https://hub.docker.com/r/readystack/wordpress) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/wordpress) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
 
 # WordPress: ReadyStack build kit
 
 The offline build kit for the Docker image `readystack/wordpress:7.1.5-CE-ubuntu24.04-r16`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
 - Release: [7.1.5-CE-ubuntu24.04-r16](https://github.com/readystack-dev/wordpress/releases/tag/7.1.5-CE-ubuntu24.04-r16)
-- Image: [`docker.io/readystack/wordpress:7.1.5-CE-ubuntu24.04-r16`](https://hub.docker.com/r/readystack/wordpress/tags), manifest digest `sha256:775babc4eb3a5d826630759a083d4e35a85b609c323b10e5c5eb86c8deb9dc3d`
+- Image: [`docker.io/readystack/wordpress:7.1.5-CE-ubuntu24.04-r16`](https://hub.docker.com/r/readystack/wordpress/tags), manifest digest `sha256:36d5390c624c924edde20e32ee4d3f56e8282afce3f8290325a377633e8b5a3a`
 - Product page: https://readystack.dev/products/wordpress
+- Source and build recipe: https://readystack.dev/products/wordpress/recipe
+- Build trail: https://readystack.dev/products/wordpress/trail/7.1.5-CE-ubuntu24.04-r16
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=wordpress
 
 ## The image
@@ -26,6 +28,18 @@ WordPress is open-source publishing software for websites and blogs. Write and s
 A typical use: A local business wants a website its staff can update without a developer. With WordPress they pick a theme, the owner writes and schedules news posts, an editor manages the pages and images, and plugins add a calendar and spam protection for comments.
 
 From the upstream project's own description: https://wordpress.org/about/, https://wordpress.org/about/features/, https://github.com/WordPress/WordPress.
+
+## This release
+
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-18 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+  - Docker Scout counts 135 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
+- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
+- Runs as a non-root user (`www-data`).
+- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
+- Rebuilt from this kit with network egress blocked on 2026-12-18; the rebuilt image digest is the published one.
+- Base: Ubuntu 24.04.
+
+The current grade, measured again every day, is on https://readystack.dev/products/wordpress.
 
 WordPress is distributed under its upstream licence (GPL-2.0-or-later); the kit contains upstream's source under that licence, and each vendored component under its own.
 
