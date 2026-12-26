@@ -33,7 +33,7 @@ RUN chmod 0755 /usr/local/bin/apache2-foreground && \
 RUN for sapi in apache2 cli; do \
       PHP_INI_SCAN_DIR=/etc/php/8.3/$sapi/conf.d php -c /etc/php/8.3/$sapi/php.ini -r '$m = array_map("strtolower", array_merge(get_loaded_extensions(), get_loaded_extensions(true))); $x = array_diff(array_slice($argv, 1), $m); if ($x) { fwrite(STDERR, "missing PHP extensions: " . implode(", ", $x) . "\n"); exit(1); }' "gd" "intl" "zip" "exif" "bcmath" "mysqli" "zend opcache" "pdo_sqlite" "curl" "dom" "mbstring" "xml" "fileinfo" "sodium" || { echo "for the $sapi configuration"; exit 1; }; \
     done
-ARG SOURCE_DATE_EPOCH=1798168955
+ARG SOURCE_DATE_EPOCH=1798251785
 RUN (getent passwd www-data >/dev/null 2>&1 || (groupadd -r www-data && useradd -r -g www-data -d /var/www/html www-data)) && \
     mkdir -p /var/www/html/wp-content /var/lib/wordpress /var/run/apache2 /var/lock/apache2 /var/log/apache2 && \
     : "${SOURCE_DATE_EPOCH:?SOURCE_DATE_EPOCH must be set for a reproducible build}" && \
@@ -73,14 +73,14 @@ RUN chown -R www-data:www-data /var/www/html/wp-content /var/lib/wordpress /var/
 LABEL org.opencontainers.image.title="WordPress"
 LABEL org.opencontainers.image.source="https://github.com/readystack-dev/wordpress"
 LABEL org.opencontainers.image.licenses="GPL-2.0-or-later"
-LABEL org.opencontainers.image.version="7.1.5-CE-ubuntu24.04-r19"
+LABEL org.opencontainers.image.version="7.2-CE-ubuntu24.04-r1"
 LABEL org.opencontainers.image.description="WordPress, the open-source publishing platform (GPL-2.0-or-later, PHP/Apache), with an embedded SQLite database by default."
 LABEL org.opencontainers.image.vendor="ReadyStack.dev"
 LABEL readystack.product="wordpress"
 LABEL readystack.edition="CE"
 LABEL readystack.build_method="source-rebuild-php"
 LABEL readystack.license.notice="GPL-2.0-or-later: WordPress core, bundled themes, Hello Dolly and WordPress.org's SQLite Database Integration; Twenty Twenty-Five fonts OFL-1.1"
-LABEL org.opencontainers.image.revision="7be93a9688cfcac7ea1c3ff00ad970ed8a47849b"
+LABEL org.opencontainers.image.revision="911ec97ba04253128a0d7c90a0dad65341a33ca4"
 LABEL readystack.upstream.source="https://github.com/WordPress/WordPress"
 LABEL org.opencontainers.image.url="https://readystack.dev/products/wordpress"
 LABEL org.opencontainers.image.documentation="https://github.com/readystack-dev/wordpress#readme"

@@ -2,22 +2,20 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fwordpress-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/wordpress) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/wordpress)](https://hub.docker.com/r/readystack/wordpress) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/wordpress) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fwordpress-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/wordpress) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/wordpress)](https://hub.docker.com/r/readystack/wordpress)
 
 # WordPress: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/wordpress:7.1.5-CE-ubuntu24.04-r19`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/wordpress:7.2-CE-ubuntu24.04-r1`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [7.1.5-CE-ubuntu24.04-r19](https://github.com/readystack-dev/wordpress/releases/tag/7.1.5-CE-ubuntu24.04-r19)
-- Image: [`docker.io/readystack/wordpress:7.1.5-CE-ubuntu24.04-r19`](https://hub.docker.com/r/readystack/wordpress/tags), manifest digest `sha256:d17fc83141de0d4794366646e1ea5f983744519c9a54a14823ca79022dbc5bf7`
+- Release: [7.2-CE-ubuntu24.04-r1](https://github.com/readystack-dev/wordpress/releases/tag/7.2-CE-ubuntu24.04-r1)
+- Image: [`docker.io/readystack/wordpress:7.2-CE-ubuntu24.04-r1`](https://hub.docker.com/r/readystack/wordpress/tags), manifest digest `sha256:8cfb72df3963f99b51a9e7858e24c2d69873623320b9b72917be6eb067ff1edd`
 - Product page: https://readystack.dev/products/wordpress
-- Source and build recipe: https://readystack.dev/products/wordpress/recipe
-- Build trail: https://readystack.dev/products/wordpress/trail/7.1.5-CE-ubuntu24.04-r19
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=wordpress
 
 ## The image
 
-Single container: Apache with mod_php, one foreground process, running WordPress 7.1.5 as www-data (uid 33) on port 8080. Self-contained by default: the database is an embedded SQLite file on the wordpress-data volume, through WordPress.org's SQLite Database Integration drop-in, so no database server and no second container are needed. Set WORDPRESS_DB_HOST and WORDPRESS_DB_PASSWORD (WORDPRESS_DB_NAME and WORDPRESS_DB_USER default to wordpress) to use your own MySQL or MariaDB server instead, the databases WordPress itself is built for. WordPress is installed by the container at its first start; the web installer is never served.
+Single container: Apache with mod_php, one foreground process, running WordPress 7.2 as www-data (uid 33) on port 8080. Self-contained by default: the database is an embedded SQLite file on the wordpress-data volume, through WordPress.org's SQLite Database Integration drop-in, so no database server and no second container are needed. Set WORDPRESS_DB_HOST and WORDPRESS_DB_PASSWORD (WORDPRESS_DB_NAME and WORDPRESS_DB_USER default to wordpress) to use your own MySQL or MariaDB server instead, the databases WordPress itself is built for. WordPress is installed by the container at its first start; the web installer is never served.
 
 ## Who uses WordPress and why
 
@@ -29,23 +27,11 @@ A typical use: A local business wants a website its staff can update without a d
 
 From the upstream project's own description: https://wordpress.org/about/, https://wordpress.org/about/features/, https://github.com/WordPress/WordPress.
 
-## This release
-
-- Docker Scout policy grade at release: **A** (94%), graded 2026-12-25 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
-  - Docker Scout counts 135 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
-- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
-- Runs as a non-root user (`www-data`).
-- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-12-25; the rebuilt image digest is the published one.
-- Base: Ubuntu 24.04.
-
-The current grade, measured again every day, is on https://readystack.dev/products/wordpress.
-
 WordPress is distributed under its upstream licence (GPL-2.0-or-later); the kit contains upstream's source under that licence, and each vendored component under its own.
 
 ## Download
 
-From the [7.1.5-CE-ubuntu24.04-r19 release](https://github.com/readystack-dev/wordpress/releases/tag/7.1.5-CE-ubuntu24.04-r19): `ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r19.tar.gz` (271.9 MB), SHA-256 `5f3539b337f9445d700bee9d6975017ef8052840c8bcf5f0d219117575ad8e00`.
+From the [7.2-CE-ubuntu24.04-r1 release](https://github.com/readystack-dev/wordpress/releases/tag/7.2-CE-ubuntu24.04-r1): `ReadyStack-wordpress-7.2-CE-ubuntu24.04-r1.tar.gz` (284.5 MB), SHA-256 `32fa47d307b82869cffe3c9da503aed2ef4c113a9dec851288588a52b8fa3b0f`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +43,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r19.rebuild.json.sigstore ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r19.rebuild.json
+  --bundle ReadyStack-wordpress-7.2-CE-ubuntu24.04-r1.rebuild.json.sigstore ReadyStack-wordpress-7.2-CE-ubuntu24.04-r1.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r19.tar.gz
-cd 7.1.5-CE-ubuntu24.04-r19
+tar -xpzf ReadyStack-wordpress-7.2-CE-ubuntu24.04-r1.tar.gz
+cd 7.2-CE-ubuntu24.04-r1
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-wordpress-7.1.5-CE-ubuntu24.04-r19.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-wordpress-7.2-CE-ubuntu24.04-r1.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 

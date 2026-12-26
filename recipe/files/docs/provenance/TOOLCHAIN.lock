@@ -137,7 +137,7 @@
     }
   ],
   "build_method": "source-rebuild-php",
-  "chain_id": 1759,
+  "chain_id": 1775,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -250,8 +250,8 @@
       "git",
       "ca-certificates"
     ],
-    "commit": "7be93a9688cfcac7ea1c3ff00ad970ed8a47849b",
-    "commit_epoch": 1795019256,
+    "commit": "911ec97ba04253128a0d7c90a0dad65341a33ca4",
+    "commit_epoch": 1796743448,
     "php_extensions": [
       "gd",
       "intl",
@@ -286,12 +286,12 @@
       "wp-content/themes/twentytwentyfive/package.json",
       "wp-content/themes/twentytwentyfive/package-lock.json"
     ],
-    "ref": "7.1.5",
+    "ref": "7.2",
     "release_notes_url": "https://wordpress.org/documentation/wordpress-version/version-{version_dashed}/",
     "repo": "https://github.com/WordPress/WordPress",
-    "source_date_epoch": 1798168955,
+    "source_date_epoch": 1798251785,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 7.1.5-CE-ubuntu24.04-r19 was cut (2026-12-25T03:22:35Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 7be93a9688cf, dated 2026-11-18T16:27:36Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 7.2-CE-ubuntu24.04-r1 was cut (2026-12-26T02:23:05Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 911ec97ba042, dated 2026-12-08T15:24:08Z (source.commit_epoch).",
     "sqlite_integration": {
       "commit": "085ea60b16c648d40464654afa667f0812c040de",
       "commit_date": "2026-09-10T09:50:45+02:00",
@@ -302,5 +302,5 @@
     },
     "submodule_init_cmd": "git clone --depth 1 --branch v3.0.2 -q https://github.com/WordPress/sqlite-database-integration /tmp/sqlite-src && test \"$(git -C /tmp/sqlite-src rev-parse HEAD)\" = 085ea60b16c648d40464654afa667f0812c040de && mkdir -p /src/readystack-vendor && cp -R /tmp/sqlite-src/packages/plugin-sqlite-database-integration /src/readystack-vendor/sqlite-database-integration && rm /src/readystack-vendor/sqlite-database-integration/wp-includes/database && cp -R /tmp/sqlite-src/packages/mysql-on-sqlite/src /src/readystack-vendor/sqlite-database-integration/wp-includes/database && rm -f /src/readystack-vendor/sqlite-database-integration/composer.json && test -f /src/readystack-vendor/sqlite-database-integration/wp-includes/database/version.php && rm -rf /tmp/sqlite-src"
   },
-  "version": "7.1.5"
+  "version": "7.2"
 }
