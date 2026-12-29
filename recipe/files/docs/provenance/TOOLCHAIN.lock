@@ -126,18 +126,18 @@
       "reason": "UBUNTU-CVE-2026-150246, USN-9867-1: login 1:4.13+dfsg1-4ubuntu3.2 -> 1:4.13+dfsg1-4ubuntu3.4"
     },
     {
-      "min_version": "8.5.0-2ubuntu10.17",
+      "min_version": "8.5.0-2ubuntu10.18",
       "package": "curl",
-      "reason": "USN-9886-1: curl 8.5.0-2ubuntu10.16 -> 8.5.0-2ubuntu10.17"
+      "reason": "UBUNTU-CVE-2026-8286: curl 8.5.0-2ubuntu10.17 -> 8.5.0-2ubuntu10.18"
     },
     {
-      "min_version": "8.5.0-2ubuntu10.17",
+      "min_version": "8.5.0-2ubuntu10.18",
       "package": "libcurl4t64",
-      "reason": "USN-9886-1: libcurl4t64 8.5.0-2ubuntu10.16 -> 8.5.0-2ubuntu10.17"
+      "reason": "UBUNTU-CVE-2026-8286: libcurl4t64 8.5.0-2ubuntu10.17 -> 8.5.0-2ubuntu10.18"
     }
   ],
   "build_method": "source-rebuild-php",
-  "chain_id": 1775,
+  "chain_id": 1804,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -289,9 +289,9 @@
     "ref": "7.2",
     "release_notes_url": "https://wordpress.org/documentation/wordpress-version/version-{version_dashed}/",
     "repo": "https://github.com/WordPress/WordPress",
-    "source_date_epoch": 1798251785,
+    "source_date_epoch": 1798561351,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 7.2-CE-ubuntu24.04-r1 was cut (2026-12-26T02:23:05Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 911ec97ba042, dated 2026-12-08T15:24:08Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 7.2-CE-ubuntu24.04-r2 was cut (2026-12-29T16:22:31Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 911ec97ba042, dated 2026-12-08T15:24:08Z (source.commit_epoch).",
     "sqlite_integration": {
       "commit": "085ea60b16c648d40464654afa667f0812c040de",
       "commit_date": "2026-09-10T09:50:45+02:00",

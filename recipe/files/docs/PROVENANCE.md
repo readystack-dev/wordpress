@@ -1,4 +1,4 @@
-# Provenance — WordPress (`7.2-CE-ubuntu24.04-r1`)
+# Provenance — WordPress (`7.2-CE-ubuntu24.04-r2`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -13,18 +13,18 @@ Every item below is copied from a record in this archive; the record is named in
 
 - Method: `source-rebuild-php`; base image `ubuntu:24.04`
 - Built with `--network=none` from vendored source, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
-- SOURCE_DATE_EPOCH: `1798251785` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1798561351` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/wordpress:7.2-CE-ubuntu24.04-r1` — index digest `sha256:8cfb72df3963f99b51a9e7858e24c2d69873623320b9b72917be6eb067ff1edd` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:cfb8b804cbc99a32cf3a795545128947b978a2600391be722f5125272a6e4559` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/wordpress:7.2-CE-ubuntu24.04-r2` — index digest `sha256:61775877d070b5c55a4349708742463b0cb349ae6a8a5ac84cacf5c5a294d41d` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:e0a31bd23e87bf702d64244acf18746455052367f4a8f88d5e7dd5390e3502a3` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/wordpress:7.2-CE-ubuntu24.04-r1`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/wordpress:7.2-CE-ubuntu24.04-r2`
 
 ## Pinned inputs, and why
 
@@ -32,5 +32,5 @@ Every item below is copied from a record in this archive; the record is named in
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-wordpress-7.2-CE-ubuntu24.04-r1.trail.json`, published beside this archive and signed with the release key (`ReadyStack-wordpress-7.2-CE-ubuntu24.04-r1.trail.json.sigstore`), and readable at https://readystack.dev/products/wordpress/trail/7.2-CE-ubuntu24.04-r1.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-wordpress-7.2-CE-ubuntu24.04-r2.trail.json`, published beside this archive and signed with the release key (`ReadyStack-wordpress-7.2-CE-ubuntu24.04-r2.trail.json.sigstore`), and readable at https://readystack.dev/products/wordpress/trail/7.2-CE-ubuntu24.04-r2.
 
